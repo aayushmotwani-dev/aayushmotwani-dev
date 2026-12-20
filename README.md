@@ -6,7 +6,7 @@ Some of my projects started with something I wanted myself. I wanted a calm e-bo
 
 My Bachelor's is in Electrical Engineering (FH Aachen), and I'm doing my Master's in Computer Engineering at RWTH Aachen. What I'm looking for is work where I can use all of it together: electrical engineering, software and design.
 
-📍 Aachen, Germany · open to full-time roles anywhere in Germany · 🇩🇪 Deutsch / 🇬🇧 English
+📍 Aachen, Germany · open to full-time roles anywhere in Germany · German and English
 
 **Now:** XR intern at **2Sync** (Unity, C#, Meta Quest) · online marketing and web development at **Kellermann**
 
@@ -39,9 +39,9 @@ My Bachelor's is in Electrical Engineering (FH Aachen), and I'm doing my Master'
 
 ### 🧰 Tools I work with
 
-**Automation and energy:** CODESYS · PC Worx (IEC 61131-3) · B&R Automation Studio · IEC 60870-5-104 · MATLAB/Simulink
-**Software:** Python · TypeScript · JavaScript · C# · React · Next.js · Node.js/Express · SQLite · PostgreSQL · Docker · Git
-**XR and media:** Unity · Meta XR SDK · OpenXR · XR Interaction Toolkit · Blender · DaVinci Resolve
+- **Automation and energy:** CODESYS · PC Worx (IEC 61131-3) · B&R Automation Studio · IEC 60870-5-104 · MATLAB/Simulink
+- **Software:** Python · TypeScript · JavaScript · C# · React · Next.js · Node.js/Express · SQLite · PostgreSQL · Docker · Git
+- **XR and media:** Unity · Meta XR SDK · OpenXR · XR Interaction Toolkit · Blender · DaVinci Resolve
 
 ---
 
