@@ -38,7 +38,7 @@ Lastwächter and Lichttest run in the CODESYS simulation with an operator panel,
 - [**Spatial Rift Lab**](https://github.com/aayushmotwani-dev/NeonRiftArena): a Unity 6 arena that fits itself to different simulated room scans
 - [**Redline Renegades**](https://github.com/aayushmotwani-dev/RedlineRenegades): a Unity 6 motorcycle racer on a mountain road (Windows build included)
 - [**Social media dashboard**](https://github.com/aayushmotwani-dev/kellermann-ai-marketing-dashboard-for-interview): a Streamlit dashboard over simulated posts, made for a job interview
-- [**ChronoVerse**](https://github.com/aayushmotwani-dev/Clock-Widget): a clock with 14 themed faces and alarms
+- [**ChronoVerse**](https://github.com/aayushmotwani-dev/Clock-Widget) · [live demo](https://aayushmotwani-dev.github.io/Clock-Widget/): a browser clock with 23 faces and alarms
 - [**Jabalpur Generic Meds**](https://github.com/aayushmotwani-dev/Pharmacy-Website): a demo pharmacy shop in English and Hindi
 - [**Portfolio website**](https://github.com/aayushmotwani-dev/cv-website): my CV site in German and English
 
