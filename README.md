@@ -34,13 +34,13 @@ Lastwächter and Lichttest run in the CODESYS simulation with an operator panel,
 - [**VR IMAX Theatre**](https://github.com/aayushmotwani-dev/VR-IMAX-Theatre): a full-size cinema for your own films on the Meta Quest 3, built in Unity
 - [**Quire**](https://github.com/aayushmotwani-dev/Quire-Epub-Reader): an e-book reader for Windows, Mac, iPhone and Android, with page curl and an offline dictionary
 - [**Manuscripta**](https://github.com/aayushmotwani-dev/writing-app) · [live](https://writingapp-aayush.vercel.app): a writing app for stories and screenplays, with character map, timeline and cloud sync
-- [**Vinyl Deck**](https://github.com/aayushmotwani-dev/Vinyl-Spotify-app-): a Spotify player that turns playlists and albums into a vinyl collection
-- [**Spatial Rift Lab**](https://github.com/aayushmotwani-dev/NeonRiftArena): a Unity 6 arena that fits itself to different simulated room scans
-- [**Redline Renegades**](https://github.com/aayushmotwani-dev/RedlineRenegades): a Unity 6 motorcycle racer on a mountain road (Windows build included)
-- [**Social media dashboard**](https://github.com/aayushmotwani-dev/kellermann-ai-marketing-dashboard-for-interview): a Streamlit dashboard over simulated posts, made for a job interview
+- [**Vinyl Deck**](https://github.com/aayushmotwani-dev/Vinyl-Spotify-app-) · [live demo](https://web-aayush-s-projectss.vercel.app): a Spotify player that turns playlists and albums into a vinyl collection
+- [**Spatial Rift Lab**](https://github.com/aayushmotwani-dev/NeonRiftArena) · [Windows release](https://github.com/aayushmotwani-dev/NeonRiftArena/releases/latest): a Unity 6 arena that fits itself to different simulated room scans
+- [**Redline Renegades**](https://github.com/aayushmotwani-dev/RedlineRenegades) · [Windows release](https://github.com/aayushmotwani-dev/RedlineRenegades/releases/latest): a Unity 6 motorcycle racer on a mountain road (Windows build included)
+- [**Kellermann Marketing Dashboard**](https://github.com/aayushmotwani-dev/kellermann-ai-marketing-dashboard-for-interview): a Streamlit dashboard over simulated posts, made for a job interview
 - [**ChronoVerse**](https://github.com/aayushmotwani-dev/Clock-Widget) · [live demo](https://aayushmotwani-dev.github.io/Clock-Widget/): a browser clock with 23 faces and alarms
 - [**Jabalpur Generic Meds**](https://github.com/aayushmotwani-dev/Pharmacy-Website): a demo pharmacy shop in English and Hindi
-- [**Portfolio website**](https://github.com/aayushmotwani-dev/cv-website): my CV site in German and English
+- [**Personal Portfolio**](https://github.com/aayushmotwani-dev/cv-website): my CV site in German and English
 
 </details>
 
